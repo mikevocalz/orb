@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Orb</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #000; overflow: hidden; font: 12px/1.4 ui-monospace, monospace; color: #aaa; }
+      canvas { display: block; width: 100%; height: 100%; }
+      #ui { position: fixed; left: 12px; bottom: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+      #ui button { background: #111; color: #ddd; border: 1px solid #333; padding: 6px 10px; cursor: pointer; }
+      #ui button:hover { border-color: #777; }
+      #info { position: fixed; right: 12px; top: 12px; opacity: .6; }
+    </style>
+  </head>
+  <body>
+    <div id="info">orb • visionOS-inspired presence</div>
+    <div id="ui">
+      <button data-action="entrance">replay entrance</button>
+      <button data-action="talk-low">talk: low</button>
+      <button data-action="talk-mid">talk: mid</button>
+      <button data-action="talk-high">talk: high</button>
+      <button data-action="idle">idle</button>
+      <button data-viseme="AA">AA</button>
+      <button data-viseme="EE">EE</button>
+      <button data-viseme="OH">OH</button>
+      <button data-viseme="OO">OO</button>
+      <button data-viseme="MM">MM</button>
+      <button data-viseme="FV">FV</button>
+      <button data-viseme="rest">rest</button>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
